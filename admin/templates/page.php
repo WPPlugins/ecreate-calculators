@@ -331,13 +331,26 @@ $eccalc_tabs = array(
 								<?php endforeach; ?>
 							</ul>
 						<?php endif; ?>
-						<p><a href="<?php echo esc_url( Eccalc_More_Plugins::all_plugins_url() ); ?>"><?php esc_html_e( 'See all our plugins', 'ecreate-calculators' ); ?></a></p>
+						<p><a href="<?php echo esc_url( Eccalc_More_Plugins::all_plugins_url() ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'See all our plugins', 'ecreate-calculators' ); ?></a></p>
 					</div>
 				</div>
 
 				<div class="eccalc-save-bar">
 					<button type="submit" class="button button-primary button-hero"><?php esc_html_e( 'Save settings', 'ecreate-calculators' ); ?></button>
 					<span class="eccalc-help"><?php esc_html_e( 'Saves every tab at once.', 'ecreate-calculators' ); ?></span>
+					<?php // Asked only once somebody has set the plugin up, never on a first visit. ?>
+					<?php if ( $saved || $settings != $eccalc_defaults ) : // phpcs:ignore Universal.Operators.StrictComparisons.LooseNotEqual -- key order and number types may differ. ?>
+						<span class="eccalc-help eccalc-review">
+							<?php
+							printf(
+								/* translators: 1: opening link tag, 2: closing link tag. */
+								esc_html__( 'Is this useful? %1$sLeave a review%2$s, so other people can find the plugin.', 'ecreate-calculators' ),
+								'<a href="https://wordpress.org/support/plugin/ecreate-calculators/reviews/#new-post" target="_blank" rel="noopener noreferrer">',
+								'</a>'
+							);
+							?>
+						</span>
+					<?php endif; ?>
 				</div>
 			</div>
 		</div>

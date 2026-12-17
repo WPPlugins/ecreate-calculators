@@ -273,6 +273,10 @@
 	margin: 0;
 }
 
+.eccalc-save-bar .eccalc-review {
+	flex: 1 0 100%;
+}
+
 .eccalc-code {
 	display: inline-block;
 	padding: 4px 8px;

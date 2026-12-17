@@ -1,9 +1,9 @@
 <?php
 /**
  * Plugin Name:       Ecreate Calculators
- * Plugin URI:        https://www.ecreateinfotech.com/services/web-development
+ * Plugin URI:        https://www.ecreateinfotech.com/plugins/ecreate-calculators
  * Description:       Eleven ready-made calculators for any page, added with a shortcode, a block or an Elementor widget, with your own currency, colours and wording.
- * Version:           1.0.0
+ * Version:           1.1.0
  * Author:            Ecreate Infotech
  * Author URI:        http://ecreateinfotech.com/
  * Requires at least: 5.9
@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'ECCALC_VERSION', '1.0.0' );
+define( 'ECCALC_VERSION', '1.1.0' );
 define( 'ECCALC_FILE', __FILE__ );
 define( 'ECCALC_DIR', plugin_dir_path( __FILE__ ) );
 define( 'ECCALC_URL', plugin_dir_url( __FILE__ ) );

@@ -100,13 +100,12 @@ class Eccalc_More_Plugins {
 	}
 
 	/**
-	 * Link to the author's plugins inside this site's admin, so a plugin can
-	 * be installed without leaving WordPress.
+	 * Link to the full list of plugins on the author's website.
 	 *
 	 * @return string
 	 */
 	public static function all_plugins_url() {
-		return self_admin_url( 'plugin-install.php?tab=search&type=author&s=' . self::AUTHOR );
+		return 'https://www.ecreateinfotech.com/plugins?utm_source=wp-plugin&utm_medium=settings&utm_campaign=ecreate-calculators';
 	}
 
 	/**
